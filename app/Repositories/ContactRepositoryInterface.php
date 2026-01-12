@@ -1,0 +1,18 @@
+<?php
+
+namespace App\Repositories;
+
+interface ContactRepositoryInterface
+{
+    public function all();
+    public function find($id);
+    public function create(array $data);
+    public function update($id, array $data);
+    public function delete($id);
+    public function restore($id);
+    public function forceDelete($id);
+    public function search($query, $gender);
+    public function getByIds(array $ids);
+    public function merge($masterId, $duplicateId);
+    public function getMergedHistory($id);
+}
